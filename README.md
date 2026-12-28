@@ -36,26 +36,13 @@
 
 ## 🚀 本地运行
 
-本项目为静态网页，无需安装依赖或构建工具。
-
-1. 下载或克隆仓库。
-2. 保持 `index.html` 与 `assets/` 目录的相对位置不变。
-3. 使用浏览器打开根目录下的 `index.html`。
+克隆仓库后，直接用浏览器打开 `index.html`，并保留 `assets/` 目录的位置。
 
 ```bash
 git clone https://github.com/Nottiaaa/fyp-reader.git
 cd fyp-reader
 ```
 
-## 🛠️ 技术说明
+## 🛠️ 技术栈
 
-- HTML：页面结构与文献内容
-- CSS：阅读布局、响应式样式与交互状态
-- 原生 JavaScript：目录导航、逐句/全文切换、图表预览等交互
-- localStorage：在浏览器本地保存阅读进度与偏好设置
-
-项目没有使用前端框架、包管理器或构建流程。
-
----
-
-<sub>个人文献阅读工具 · 内容与阅读进度保存在本地浏览器中</sub>
+原生 **HTML / CSS / JavaScript**，使用 **localStorage** 保存阅读进度与偏好；无需安装依赖或构建。
